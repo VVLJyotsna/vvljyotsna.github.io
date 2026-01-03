@@ -3,7 +3,9 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Jyotsna Vadali | Senior Software Engineer (Frontend Focus)</title>
+    <title>
+      Jyotsna Vadali | Senior Software Engineer | Senior Frontend Developer
+    </title>
     <meta
       name="description"
       content="Jyotsna Vadali – Senior Software Engineer with a frontend focus. Product-minded, data-driven, and passionate about mentorship and growth."
@@ -23,6 +25,7 @@
 
     <!-- Your custom styles -->
     <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="animations.css" />
   </head>
 
   <body>
@@ -45,7 +48,9 @@
         </button>
 
         <div class="collapse navbar-collapse" id="navMenu">
-          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-2">
+          <ul
+            class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-2 align-items-center"
+          >
             <li class="nav-item">
               <a class="nav-link" href="#about">About</a>
             </li>
@@ -61,6 +66,15 @@
             <li class="nav-item">
               <a class="nav-link" href="#contact">Contact</a>
             </li>
+            <li class="nav-item">
+              <button
+                class="theme-toggle"
+                id="themeToggle"
+                title="Toggle dark mode"
+              >
+                <i class="bi bi-moon"></i>
+              </button>
+            </li>
           </ul>
         </div>
       </div>
@@ -71,19 +85,30 @@
       <div class="container py-5">
         <div class="row align-items-center g-4">
           <div class="col-lg-8">
-            <span class="badge text-bg-dark mb-3"
-              >Senior Software Engineer · Frontend Focus</span
-            >
+            <span class="badge text-bg-dark mb-3">
+              Senior Software Engineer | Senior Frontend Engineer
+            </span>
             <h1 class="display-5 fw-bold mb-3">
               Building user-centric products with strong engineering
               foundations.
             </h1>
             <p class="lead text-secondary mb-4">
-              I’m Jyotsna — a product-minded engineer with 8+ years of
+              I’m Jyotsna a product-minded software engineer with 8+ years of
               experience building scalable platforms, modern web experiences,
               and data-driven systems. I enjoy partnering with product/design,
               owning outcomes, and mentoring engineers.
             </p>
+
+            <div class="seeking-banner mb-4">
+              <p class="mb-0">
+                <strong>Seeking:</strong>
+                <strong
+                  >Senior Software Engineer | Senior Frontend Developer</strong
+                >
+                roles · Growth-minded · Experienced mentor · Excited to expand
+                my career
+              </p>
+            </div>
 
             <div class="d-flex flex-wrap gap-2">
               <a class="btn btn-dark btn-lg" href="#contact"
@@ -111,27 +136,37 @@
           </div>
 
           <div class="col-lg-4">
-            <div class="card shadow-sm border-0">
-              <div class="card-body">
-                <h2 class="h5 fw-bold mb-3">Quick Highlights</h2>
-                <ul class="list-unstyled mb-0">
-                  <li class="mb-2">
-                    <i class="bi bi-check2-circle me-2"></i> Frontend expertise
-                    (React/TypeScript)
-                  </li>
-                  <li class="mb-2">
-                    <i class="bi bi-check2-circle me-2"></i> Strong full-stack +
-                    cloud experience
-                  </li>
-                  <li class="mb-2">
-                    <i class="bi bi-check2-circle me-2"></i> Mentorship and team
-                    enablement
-                  </li>
-                  <li class="mb-0">
-                    <i class="bi bi-check2-circle me-2"></i> Outcome-oriented,
-                    product-minded delivery
-                  </li>
-                </ul>
+            <div class="d-flex flex-column gap-4">
+              <!-- Profile Image -->
+              <img
+                src="jyotsna.jpg"
+                alt="Jyotsna Vadali"
+                class="profile-image"
+              />
+
+              <!-- Quick Highlights Card -->
+              <div class="card shadow-sm border-0 highlights-card">
+                <div class="card-body">
+                  <h2 class="h5 fw-bold mb-3">Quick Highlights</h2>
+                  <ul class="list-unstyled mb-0">
+                    <li class="mb-2">
+                      <i class="bi bi-check2-circle me-2"></i> Frontend
+                      expertise (React/TypeScript)
+                    </li>
+                    <li class="mb-2">
+                      <i class="bi bi-check2-circle me-2"></i> Strong full-stack
+                      + cloud experience
+                    </li>
+                    <li class="mb-2">
+                      <i class="bi bi-check2-circle me-2"></i> Mentorship and
+                      team enablement
+                    </li>
+                    <li class="mb-0">
+                      <i class="bi bi-check2-circle me-2"></i> Outcome-oriented,
+                      product-minded delivery
+                    </li>
+                  </ul>
+                </div>
               </div>
             </div>
           </div>
@@ -146,23 +181,26 @@
           <div class="col-lg-8">
             <h2 class="fw-bold mb-3">About</h2>
             <p class="text-secondary mb-3">
-              I enjoy owning ambiguous problems end-to-end: understanding the
-              user, designing solutions with product/design, and shipping
-              high-quality features with measurable impact. I’m especially
-              energized by frontend work that improves usability, performance,
-              and accessibility.
+              I am a versatile software engineer with 8+ years of experience
+              building scalable, user-focused solutions across the full stack.
+              From designing intuitive user interfaces to architecting robust
+              backend systems, I thrive on solving complex problems and
+              delivering impactful results.
             </p>
             <p class="text-secondary mb-0">
-              I’ve mentored engineers and helped teams move faster through
-              better tooling, automation, and clearer technical direction.
+              I enjoy collaborating with cross-functional teams, mentoring
+              engineers, and driving technical excellence. My expertise spans
+              modern frontend frameworks, backend development, cloud
+              infrastructure, and data-driven systems, enabling me to deliver
+              end-to-end solutions that align with business goals.
             </p>
           </div>
           <div class="col-lg-4">
             <div class="p-4 rounded-4 bg-light border">
               <h3 class="h6 fw-bold">Currently interested in</h3>
               <ul class="mb-0 text-secondary">
-                <li>Senior Software Engineer (Frontend Focus)</li>
-                <li>Product-minded engineering roles</li>
+                <li>Senior Software Engineer roles</li>
+                <li>Full-stack development opportunities</li>
                 <li>Teams that value mentorship & growth</li>
               </ul>
             </div>
@@ -185,7 +223,9 @@
                 >
                   <div>
                     <h3 class="h5 fw-bold mb-1">Senior Software Engineer</h3>
-                    <div class="text-secondary">MMIT · Boston, MA</div>
+                    <div class="text-secondary">
+                      Managed Markets Insights & Technology · Boston, MA
+                    </div>
                   </div>
                   <span class="badge text-bg-secondary"
                     >Jun 2023 – Present</span
@@ -474,9 +514,21 @@
               </p>
 
               <div class="d-grid gap-2">
-                <a class="btn btn-dark" href="mailto:jyotsna.vadali@gmail.com">
-                  <i class="bi bi-envelope"></i> jyotsna.vadali@gmail.com
-                </a>
+                <div class="d-flex gap-2">
+                  <a
+                    class="btn btn-dark flex-grow-1"
+                    href="mailto:jyotsna.vadali@gmail.com"
+                  >
+                    <i class="bi bi-envelope"></i> jyotsna.vadali@gmail.com
+                  </a>
+                  <button
+                    class="btn btn-dark"
+                    id="copyEmailBtn"
+                    title="Copy email"
+                  >
+                    <i class="bi bi-clipboard"></i>
+                  </button>
+                </div>
                 <a
                   class="btn btn-outline-dark"
                   href="https://www.linkedin.com/in/vjyotsna"
@@ -514,18 +566,9 @@
     <!-- Footer -->
     <footer class="border-top bg-white">
       <div class="container py-4">
-        <div
-          class="d-flex flex-column flex-md-row justify-content-between gap-2"
-        >
+        <div class="d-flex flex-column flex-md-row justify-content-end gap-2">
           <div class="text-secondary small">
             © <span id="year"></span> Jyotsna Vadali
-          </div>
-
-          <!-- Your requested line -->
-          <div class="text-secondary small">
-            Seeking:
-            <strong>Senior Software Engineer (Frontend Focus)</strong> roles ·
-            Growth-minded · Experienced mentor · Excited to expand my career
           </div>
         </div>
       </div>
@@ -536,6 +579,76 @@
 
     <script>
       document.getElementById("year").textContent = new Date().getFullYear();
+
+      // Dark Mode Toggle
+      const themeToggle = document.getElementById("themeToggle");
+      const htmlElement = document.documentElement;
+      const prefersDark = window.matchMedia("(prefers-color-scheme: dark)");
+
+      // Load saved theme preference or use system preference
+      const currentTheme =
+        localStorage.getItem("theme") ||
+        (prefersDark.matches ? "dark" : "light");
+
+      if (currentTheme === "dark") {
+        document.body.classList.add("dark-mode");
+        themeToggle.innerHTML = '<i class="bi bi-sun"></i>';
+      }
+
+      themeToggle.addEventListener("click", function () {
+        document.body.classList.toggle("dark-mode");
+        const isDarkMode = document.body.classList.contains("dark-mode");
+
+        // Update icon
+        themeToggle.innerHTML = isDarkMode
+          ? '<i class="bi bi-sun"></i>'
+          : '<i class="bi bi-moon"></i>';
+
+        // Save preference
+        localStorage.setItem("theme", isDarkMode ? "dark" : "light");
+      });
+
+      // Copy email to clipboard
+      const copyEmailBtn = document.getElementById("copyEmailBtn");
+      if (copyEmailBtn) {
+        copyEmailBtn.addEventListener("click", function () {
+          const email = "jyotsna.vadali@gmail.com";
+          navigator.clipboard.writeText(email).then(() => {
+            const originalIcon = copyEmailBtn.innerHTML;
+            copyEmailBtn.innerHTML = '<i class="bi bi-check-circle"></i>';
+            copyEmailBtn.classList.add("btn-success");
+            copyEmailBtn.classList.remove("btn-dark");
+
+            setTimeout(() => {
+              copyEmailBtn.innerHTML = originalIcon;
+              copyEmailBtn.classList.remove("btn-success");
+              copyEmailBtn.classList.add("btn-dark");
+            }, 2000);
+          });
+        });
+      }
+
+      // Scroll animation for elements
+      const observerOptions = {
+        threshold: 0.1,
+        rootMargin: "0px 0px -50px 0px",
+      };
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, observerOptions);
+
+      document
+        .querySelectorAll(".card, .testimonial-card, .timeline-item")
+        .forEach((el) => {
+          el.classList.add("scroll-animate");
+          observer.observe(el);
+        });
     </script>
   </body>
 </html>
